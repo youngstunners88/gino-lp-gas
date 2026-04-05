@@ -20,6 +20,7 @@ export default function GinoLPGas() {
 
   return (
     <div className="min-h-screen bg-white font-sans" style={{ fontFamily: "SF Pro Display, -apple-system, BlinkMacSystemFont, sans-serif" }}>
+      <title>Gino LP Gas | LPG Delivery Westville</title>
       {/* Navigation */}
       <nav className="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-[#e5edf5]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -330,7 +331,7 @@ export default function GinoLPGas() {
               Registered Installer for Domestic & Commercial LPG
             </p>
             <p className="text-white/40 text-xs">
-              © 2025 Gino LP Gas. All rights reserved.
+              © 2026 Gino LP Gas. All rights reserved.
             </p>
           </div>
         </div>
